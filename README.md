@@ -66,3 +66,15 @@ My academic research project, **MedVisionRx: A Unified Healthcare Support Platfo
 Open to software development internships, full-stack roles and graduate engineering opportunities.
 
 [Portfolio](https://vtu26220-boop.github.io/Pathuri_Sujith_Reddy_portfolio/) · [Resume](https://drive.google.com/file/d/1zHWMW4aNr470HOE3PmQ9sh9xB46DhmLr/view?usp=drive_link) · [LinkedIn](https://www.linkedin.com/in/pathuri-sujith-reddy-30a634285) · [HackerRank](https://www.hackerrank.com/profile/vtu26220) · [Email](mailto:psrgithub@gmail.com)
+
+
+
+---
+
+## Contribution Journey
+
+<div align="center">
+
+<img width="100%" src="https://raw.githubusercontent.com/sujithreddy-dev/sujithreddy-dev/output/snake.svg" alt="Contribution Snake"/>
+
+</div>
